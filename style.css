@@ -1,0 +1,108 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --bg-main: #0d1117;        
+  --bg-card: #161b22;        
+  --border-color: #30363d;   
+  --text-main: #e6edf3;      
+  --text-muted: #8b949e;     
+  
+  
+  --accent-cyan: #79c0ff;    
+  --accent-green: #7ee787;   
+  --accent-purple: #d2a8ff; 
+}
+
+body {
+  font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+  line-height: 1.6;
+  background-color: var(--bg-main);
+  color: var(--text-main);
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+header {
+  background-color: var(--bg-card);
+  border-bottom: 1px solid var(--border-color);
+  padding: 50px 0;
+  text-align: center;
+}
+
+.profile-img {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  border: 3px solid var(--accent-cyan);
+  margin-bottom: 15px;
+  object-fit: cover;
+  box-shadow: 0 0 15px rgba(121, 192, 255, 0.2);
+}
+
+header h1 {
+  font-size: 2.2rem;
+  color: var(--text-main);
+  margin-bottom: 5px;
+}
+
+.tagline {
+  font-size: 1.1rem;
+  color: var(--accent-cyan);
+}
+
+/* Content Sections */
+main {
+  padding: 30px 0;
+}
+
+.card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  padding: 25px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.card h2 {
+  color: var(--accent-cyan);
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 8px;
+  margin-bottom: 15px;
+  font-size: 1.4rem;
+}
+
+/* Skills List */
+.skills-list {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skills-list li {
+  background-color: rgba(126, 231, 135, 0.1);
+  color: var(--accent-green);
+  border: 1px solid rgba(126, 231, 135, 0.3);
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+/* Footer Section */
+footer {
+  text-align: center;
+  padding: 25px 0;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  border-top: 1px solid var(--border-color);
+}
